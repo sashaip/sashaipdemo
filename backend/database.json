@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "admin_1779169003230",
+      "login": "Admin26",
+      "password": "$2b$10$P568EKa1EdLuZjQvLiX.CeZxO4tQDEdNredsJCxFeR5N3COAQ.766",
+      "fio": "Администратор системы",
+      "phone": "+70000000000",
+      "email": "admin@banketam.net",
+      "role": "admin",
+      "createdAt": ""
+    }
+  ]
+}

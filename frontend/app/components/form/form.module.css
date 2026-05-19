@@ -1,0 +1,48 @@
+.form {
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  background-color: #111827;
+  border-radius: 12px;
+  border: 1px solid #d1d5db4d;
+  width: fit-content;
+  min-width: 500px;
+  padding: 48px;
+}
+
+.form_inputs {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.button {
+  width: 100%;
+  padding: 20px;
+  font-size: 20px;
+  background-color: #0EA5E9;
+  color: white;
+  border-radius: 12px;
+  margin-top: 30px;
+}
+
+.register_link {
+  font-size: 16px;
+  text-decoration: underline;
+  color:white;
+  margin-top: 10px;
+  display: block;
+}
+
+
+@media screen  and (max-width: 768px){
+  .form {
+    width: 100%;
+    max-width: unset;
+    min-width: unset;
+    padding: 24px 16px;
+  }
+  .button {
+    padding: 10px;
+  }
+}

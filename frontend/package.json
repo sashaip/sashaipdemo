@@ -1,0 +1,22 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "swiper": "^12.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "25.9.0",
+    "@types/react": "19.2.14",
+    "babel-plugin-react-compiler": "1.0.0",
+    "typescript": "6.0.3"
+  }
+}

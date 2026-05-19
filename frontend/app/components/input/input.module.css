@@ -1,0 +1,20 @@
+
+.input {
+    width: 100%;
+    background-color: #13163a;
+    font-size: 18px;
+    padding: 20px;
+    color: white;
+    border-radius: 12px;
+}
+
+.input::placeholder {
+    color: #54577a;
+}
+@media screen and (max-width: 768px){
+   .input {
+        padding: 10px !important;
+
+    }
+}
+
